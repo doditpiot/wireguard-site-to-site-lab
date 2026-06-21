@@ -1,0 +1,11 @@
+# WireGuard site-to-site configuration - Site B
+# Author: HAMAILI Ahmed-Imad
+
+[Interface]
+Address = 10.77.0.2/30
+ListenPort = 51820
+PrivateKey = <SITE_B_PRIVATE_KEY>
+
+[Peer]
+PublicKey = <SITE_A_PUBLIC_KEY>
+AllowedIPs = 10.77.0.1/32, 192.168.10.0/24

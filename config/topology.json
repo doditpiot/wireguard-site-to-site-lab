@@ -1,0 +1,27 @@
+{
+  "project": "WireGuard Site-to-Site VPN",
+  "author": "HAMAILI Ahmed-Imad",
+  "vpn": {
+    "network": "10.77.0.0/30",
+    "port": 51820,
+    "keepalive": 25
+  },
+  "site_a": {
+    "name": "site-a-pi-gateway",
+    "role": "raspberry-pi-gateway",
+    "lan_cidr": "192.168.10.0/24",
+    "lan_gateway_ip": "192.168.10.1",
+    "lan_interface": "eth0",
+    "wg_address": "10.77.0.1/30",
+    "endpoint": ""
+  },
+  "site_b": {
+    "name": "site-b-edge-gateway",
+    "role": "remote-edge-gateway",
+    "lan_cidr": "192.168.20.0/24",
+    "lan_gateway_ip": "192.168.20.1",
+    "lan_interface": "eth0",
+    "wg_address": "10.77.0.2/30",
+    "endpoint": "site-b.example.net:51820"
+  }
+}

@@ -1,0 +1,22 @@
+# Local WireGuard secrets generated on each machine
+secrets/
+*.key
+*.private
+*.pub
+
+# Generated WireGuard configs contain private keys and must be regenerated locally.
+generated/site-a/wg0.conf
+generated/site-b/wg0.conf
+generated/static-routes.txt
+generated/local/
+
+# Local runtime outputs
+*.log
+*.tmp
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
